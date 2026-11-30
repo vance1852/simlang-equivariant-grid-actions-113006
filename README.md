@@ -4,7 +4,7 @@ fixtures/program.txt 保存源声明或示例规程。fixtures/records.json 保�
 
 ## 交换约定
 
-mirror 还要变换 gate 的方向和位置。target 可识别显式改写动作，也可用每次运行的 frame 映射；cap 是可储计划数量。observed 属对应 part。
+mirror 还要变换 gate 的方向和位置。gate 约束进入该列的方向。target 可识别显式改写动作，也可用每次运行的 frame 映射。cap 是可储计划数量。observed 属对应 part。
 
 ## 读取资料
 
