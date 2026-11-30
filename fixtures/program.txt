@@ -1,0 +1,5 @@
+grid W 0..4 by 0..2;
+reflect LR (x,y)->(4-x,y) actions { east=west; west=east; };
+move east from x to x+1;
+move west from x to x-1;
+observe side and gate-cross;

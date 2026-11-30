@@ -1,0 +1,64 @@
+{
+  "maps": {
+    "plain": {
+      "gate": null
+    },
+    "marked": {
+      "gate": {
+        "x": 2,
+        "only": "east"
+      }
+    }
+  },
+  "targets": {
+    "desk": {
+      "cap": 2,
+      "frame": true,
+      "explicit": true
+    }
+  },
+  "inputs": [
+    {
+      "id": "left",
+      "x": 1,
+      "action": "east"
+    },
+    {
+      "id": "right",
+      "x": 3,
+      "action": "west"
+    }
+  ],
+  "events": [
+    {
+      "device": "desk",
+      "kind": "loaded",
+      "program": "p1",
+      "part": "left",
+      "frame": "id"
+    },
+    {
+      "device": "desk",
+      "kind": "loaded",
+      "program": "p1",
+      "part": "right",
+      "frame": "LR"
+    },
+    {
+      "device": "desk",
+      "kind": "observed",
+      "part": "left",
+      "from": 1,
+      "to": 2,
+      "direction": "east"
+    },
+    {
+      "device": "desk",
+      "kind": "observed",
+      "part": "right",
+      "from": 3,
+      "to": 4,
+      "direction": "east"
+    }
+  ]
+}
